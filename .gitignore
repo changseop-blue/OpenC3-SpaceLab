@@ -4,12 +4,18 @@
 *.secret
 *token*
 *credential*
+*password*
 
 # Private keys and certificates
 *.key
 *.pem
 *.p12
 *.pfx
+*.crt
+*.cer
+*.csr
+*.jks
+*.keystore
 
 # Backups and logs
 *.bak
@@ -21,8 +27,18 @@ volumes/
 data/
 logs/
 *.db
+*.sqlite
+*.sqlite3
 
-# Python and OS files
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+
+# macOS
 .DS_Store
+
+# IDE
+.idea/
+.vscode/
