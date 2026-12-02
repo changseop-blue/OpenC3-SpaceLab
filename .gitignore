@@ -1,0 +1,28 @@
+# Credentials and environment files
+.env
+.env.*
+*.secret
+*token*
+*credential*
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Backups and logs
+*.bak
+*.backup
+*.log
+
+# Runtime data
+volumes/
+data/
+logs/
+*.db
+
+# Python and OS files
+__pycache__/
+*.pyc
+.DS_Store
