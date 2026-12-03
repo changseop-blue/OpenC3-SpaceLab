@@ -42,3 +42,6 @@ venv/
 # IDE
 .idea/
 .vscode/
+
+# Mac Redis ACL credentials
+/docker/mac/openc3-redis/users.acl
